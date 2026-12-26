@@ -1,0 +1,1 @@
+window.META={"w": 30720, "h": 17280, "tile": 512, "max": 6, "dir": "tiles", "dl": {"name": "ClaudeChristmas-32K.jpg", "size": 148464895, "parts": ["download/ClaudeChristmas-32K.jpg.part1", "download/ClaudeChristmas-32K.jpg.part2", "download/ClaudeChristmas-32K.jpg.part3", "download/ClaudeChristmas-32K.jpg.part4"], "file8": "download/ClaudeChristmas-8K.jpg", "size8": 14563703}};
