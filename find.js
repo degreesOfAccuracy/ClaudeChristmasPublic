@@ -96,9 +96,9 @@ window.FIND=[
 "r": 0.0202
 },
 {
-"t": "The camera that is taking this very picture wears a paper hat; its note says \"10 SECONDS! RUN, DEREK\"",
-"x": 0.5,
-"y": 0.6147,
+"t": "WALLY! His chair at the table is empty: he is standing behind the photographer, and only the round mirror gives him away",
+"x": 0.4955,
+"y": 0.1821,
 "r": 0.012
 },
 {
@@ -108,9 +108,9 @@ window.FIND=[
 "r": 0.0131
 },
 {
-"t": "Aunt's phone case: a pineapple and \"best auntie EVER\"",
-"x": 0.7227,
-"y": 0.3659,
+"t": "Auntie's phone case says \"best auntie EVER\"",
+"x": 0.7104,
+"y": 0.3831,
 "r": 0.0137
 },
 {
@@ -162,7 +162,7 @@ window.FIND=[
 "r": 0.0135
 },
 {
-"t": "The present is a KAZOO party pack: \"24 pieces! EXTRA LOUD, no batteries, no off switch\"",
+"t": "The present is a KAZOO party pack: \"24 pieces! EXTRA LOUD, no off switch\"",
 "x": 0.1298,
 "y": 0.8624,
 "r": 0.0194
@@ -204,21 +204,15 @@ window.FIND=[
 "r": 0.0172
 },
 {
-"t": "Great-grandpa wears only one tartan slipper: the mouse asleep in the foreground has the other",
-"x": 0.7412,
-"y": 0.5294,
-"r": 0.012
-},
-{
 "t": "Great-grandpa's nearly empty sherry glass, asleep but not spilled",
 "x": 0.7491,
 "y": 0.4077,
 "r": 0.012
 },
 {
-"t": "The pudding bearer's apron: \"IF IT'S NOT ON FIRE IT'S NOT PUDDING\" (only its edge shows past the armchair from cam main)",
-"x": 0.7766,
-"y": 0.3832,
+"t": "The pudding comes with a warning: \"IF IT'S NOT ON FIRE IT'S NOT PUDDING\"",
+"x": 0.783,
+"y": 0.345,
 "r": 0.012
 },
 {
@@ -264,13 +258,7 @@ window.FIND=[
 "r": 0.0144
 },
 {
-"t": "Wally's plate: a heart-shaped roast potato",
-"x": 0.5123,
-"y": 0.55,
-"r": 0.0155
-},
-{
-"t": "A tiny red axe stuck in the yule log, next to a woodpile of chocolate fingers",
+"t": "A tiny red axe stuck in the yule log",
 "x": 0.9038,
 "y": 0.3825,
 "r": 0.012
@@ -306,7 +294,7 @@ window.FIND=[
 "r": 0.0133
 },
 {
-"t": "Dad has a pencil tucked behind his ear and the tip of his tongue out while carving",
+"t": "Dad has a pencil tucked behind his ear while carving",
 "x": 0.6109,
 "y": 0.3173,
 "r": 0.0133
@@ -324,7 +312,7 @@ window.FIND=[
 "r": 0.0177
 },
 {
-"t": "Mashed potato and three peas on the baby's face, one pea on the forehead",
+"t": "Mashed potato and a pea on the baby's face",
 "x": 0.8133,
 "y": 0.5678,
 "r": 0.0175
@@ -336,7 +324,7 @@ window.FIND=[
 "r": 0.0196
 },
 {
-"t": "The teenager has one earbud in; his crown is on the dog",
+"t": "The teenager's crown is on the dog",
 "x": 0.7014,
 "y": 0.5016,
 "r": 0.0173
@@ -409,7 +397,7 @@ window.FIND=[
 },
 {
 "t": "THE GETAWAY PLAN: a suitcase stuffed with cheese, marked C.J., and a one-way ticket to Wensleydale wait on Platform 9 3/4 oz. Jack is not here yet, but Nutmeg is, with the rolling pin",
-"x": 0.976,
+"x": 0.9789,
 "y": 0.839,
 "r": 0.0183
 },
@@ -421,9 +409,9 @@ window.FIND=[
 },
 {
 "t": "WANTED poster no. 1 for Cheddar Jack; the reward goes up from poster to poster",
-"x": 0.1018,
-"y": 0.5385,
-"r": 0.0122
+"x": 0.0585,
+"y": 0.5104,
+"r": 0.012
 },
 {
 "t": "WANTED poster no. 2 for Cheddar Jack; the reward goes up from poster to poster",
@@ -433,9 +421,9 @@ window.FIND=[
 },
 {
 "t": "WANTED poster no. 3 for Cheddar Jack; the reward goes up from poster to poster",
-"x": 0.1478,
-"y": 0.6192,
-"r": 0.0133
+"x": 0.1479,
+"y": 0.5886,
+"r": 0.0129
 },
 {
 "t": "WANTED poster no. 4 for Cheddar Jack; the reward goes up from poster to poster",
@@ -679,7 +667,7 @@ window.FIND=[
 },
 {
 "t": "Road works at a gravy spill: one matchstick man shovels, three drink tea and watch",
-"x": 0.4573,
+"x": 0.4549,
 "y": 0.5484,
 "r": 0.0154
 },
@@ -697,8 +685,8 @@ window.FIND=[
 },
 {
 "t": "A choir of clothes-peg angels sings at full stretch; one of them is a bit short",
-"x": 0.5757,
-"y": 0.5419,
+"x": 0.603,
+"y": 0.5405,
 "r": 0.0151
 },
 {
@@ -763,8 +751,8 @@ window.FIND=[
 },
 {
 "t": "Two moths in sunglasses sunbathe on deck chairs under the sideboard lamp",
-"x": 0.8473,
-"y": 0.3687,
+"x": 0.854,
+"y": 0.3739,
 "r": 0.012
 },
 {
@@ -787,8 +775,8 @@ window.FIND=[
 },
 {
 "t": "Acorn children use the round mirror's gilt frame as a slide",
-"x": 0.5409,
-"y": 0.1742,
+"x": 0.5311,
+"y": 0.1728,
 "r": 0.012
 },
 {
@@ -913,14 +901,14 @@ window.FIND=[
 },
 {
 "t": "Walnut boats queue for the candle lighthouse; the ladybird captain is at the wrong end",
-"x": 0.8628,
-"y": 0.3754,
+"x": 0.8587,
+"y": 0.3769,
 "r": 0.012
 },
 {
 "t": "The summit of a present: the sprout cheers beside his TOP! flag, his mouse porter has collapsed",
-"x": 0.0827,
-"y": 0.6718,
+"x": 0.0748,
+"y": 0.6164,
 "r": 0.015
 },
 {
@@ -937,8 +925,8 @@ window.FIND=[
 },
 {
 "t": "The bravest mouse in the house naps in a paper crown on top of the sleeping cat",
-"x": 0.7509,
-"y": 0.4145,
+"x": 0.7493,
+"y": 0.4116,
 "r": 0.012
 },
 {
@@ -970,6 +958,66 @@ window.FIND=[
 "x": 0.5209,
 "y": 0.1737,
 "r": 0.0165
+},
+{
+"t": "MERRY FLYMAS: four spiders in paper crowns hold their Christmas dinner upside down on the ceiling, with a fly for the roast",
+"x": 0.5741,
+"y": 0.0294,
+"r": 0.0151
+},
+{
+"t": "Spider Santa flies across the ceiling on a line of silk, pulled by four stag beetles; the first one has a red nose. HO x 8: one for each leg",
+"x": 0.418,
+"y": 0.0477,
+"r": 0.0144
+},
+{
+"t": "WEB SITE UNDER CONSTRUCTION: one spider in a hard hat builds, another one supervises",
+"x": 0.7915,
+"y": 0.0407,
+"r": 0.0185
+},
+{
+"t": "Boris the spider has hung up a stocking for each of his eight feet",
+"x": 0.2047,
+"y": 0.0326,
+"r": 0.0184
+},
+{
+"t": "DO NOT DISTURB UNTIL MARCH: five bats in sleeping bags; four are asleep, one has just remembered that it is Christmas",
+"x": 0.0784,
+"y": 0.049,
+"r": 0.0159
+},
+{
+"t": "CAFE CURTAIN, all you can eat: the moths are having velvet for Christmas dinner",
+"x": 0.3005,
+"y": 0.1659,
+"r": 0.012
+},
+{
+"t": "The ants have formed up on the cupboard door: MORE CAKE PLEASE",
+"x": 0.6393,
+"y": 0.3791,
+"r": 0.012
+},
+{
+"t": "SNAIL MAIL: the Christmas post is on its way up the wallpaper and arrives in 2031",
+"x": 0.8472,
+"y": 0.2074,
+"r": 0.012
+},
+{
+"t": "NORTH FACE, beginners only: three roped climbers on the kitchen door",
+"x": 0.8249,
+"y": 0.256,
+"r": 0.012
+},
+{
+"t": "DUST BUNNIES ANONYMOUS: 364 days since the last hoover",
+"x": 0.2192,
+"y": 0.7222,
+"r": 0.0155
 },
 {
 "t": "Tiny Ginger Wilf #2 hiding in Finn's stocking next to the rubber duck",
@@ -1057,14 +1105,14 @@ window.FIND=[
 },
 {
 "t": "An elf on the shelf, sitting on a pile of books with its legs dangling",
-"x": 0.6656,
+"x": 0.6736,
 "y": 0.2911,
 "r": 0.012
 },
 {
 "t": "A sprung mousetrap on top of the bookcase, cheese gone (see the mouse running away from it)",
-"x": 0.6481,
-"y": 0.0993,
+"x": 0.6197,
+"y": 0.0965,
 "r": 0.012
 },
 {
@@ -1278,9 +1326,9 @@ window.FIND=[
 "r": 0.012
 },
 {
-"t": "Seen only in the round mirror and baubles: the photographer's tripod camera wears a bobble hat",
+"t": "Only in the round mirror: the camera that is taking this very picture wears a bobble hat",
 "x": 0.5,
-"y": 0.5794,
+"y": 0.1919,
 "r": 0.012
 },
 {
@@ -1690,5 +1738,35 @@ window.FIND=[
 "x": 0.2054,
 "y": 0.9123,
 "r": 0.0202
+},
+{
+"t": "The dog has his own stocking on the tree: MAX, with a bone on the toe",
+"x": 0.1069,
+"y": 0.2234,
+"r": 0.012
+},
+{
+"t": "The family photo hangs on the tree as well, in a gold frame with a bow",
+"x": 0.1227,
+"y": 0.2904,
+"r": 0.012
+},
+{
+"t": "Poppy's handprint ornament, from when she was 3",
+"x": 0.1162,
+"y": 0.3517,
+"r": 0.012
+},
+{
+"t": "Clothes-peg reindeer with googly eyes",
+"x": 0.0933,
+"y": 0.2774,
+"r": 0.012
+},
+{
+"t": "Home-made angel out of paper and a doily",
+"x": 0.244,
+"y": 0.3174,
+"r": 0.012
 }
 ];
